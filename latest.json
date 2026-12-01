@@ -1,8 +1,8 @@
 {
   "vktv": { "version": "1.6.7", "asar": "vktv/app-1.6.7.asar", "sha256": "bb842255162803852b2e1b1bf132c9cfe56e5f17e859e5171cb0c097ee275c46", "size": 1797899, "electron": "33.2.1", "notes": "Améliorations du compte en ligne" },
-  "vkseries": { "version": "1.41.0", "asar": "vkseries/app-1.41.0.asar", "sha256": "b01cd00a8504bf0c254b6f56c1c2a20ce2ab73e94ed619d29e03d7e7f087b49d", "size": 1885937, "electron": "33.2.1", "notes": "Tout faire depuis le site : mise en ligne et sous-titrage sans le PC ; tes clés IA copiées dans ton compte en ligne ; catégories et sous-catégories." },
+  "vkseries": { "version": "1.42.0", "asar": "vkseries/app-1.42.0.asar", "sha256": "5b1a3044cff89b5da2937d0336212dea61513a3c42fe1e2c20c264b4d3f5c177", "size": 1891407, "electron": "33.2.1", "notes": "Tes clés IA sont celles de ton compte : les mêmes sur le PC et sur le site, toujours synchronisées. Tout faire depuis le site ; catégories et sous-catégories." },
   "android": { "code": 10, "version": "1.5.1", "apk": "android/VkTV-1.5.1.apk", "notes": "Faite pour les Android récents (plus d'avertissement « version antérieure d'Android ») · diffusion sur TV · mise à jour sans réinstaller" },
   "android_www": { "version": "1.6.7", "zip": "vktv/www-1.6.7.zip", "sha256": "e6ab6719c917e0dfc3616a2ee3b3f122b4796f1d95aea5387ce0ff8de56095a6", "minApk": 9 },
   "vkseries_android": { "code": 6, "version": "2.1.0", "apk": "android/VDIZI-2.1.0.apk", "notes": "VkSéries devient VDIZI : nouveau nom et nouveau logo" },
-  "vkseries_www": { "version": "1.41.0", "zip": "vkseries/www-1.41.0.zip", "sha256": "aa7ef4ff7d289868271db87586f3f42232245c825408f1ab0088253750709272", "minApk": 4 }
+  "vkseries_www": { "version": "1.42.0", "zip": "vkseries/www-1.42.0.zip", "sha256": "750fc898e5760bb20a86ed91bc8aa014b350ccb1161faa667c020d01bdec2ba6", "minApk": 4 }
 }
