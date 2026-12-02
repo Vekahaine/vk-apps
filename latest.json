@@ -1,8 +1,8 @@
 {
   "vktv": { "version": "1.6.7", "asar": "vktv/app-1.6.7.asar", "sha256": "bb842255162803852b2e1b1bf132c9cfe56e5f17e859e5171cb0c097ee275c46", "size": 1797899, "electron": "33.2.1", "notes": "Améliorations du compte en ligne" },
-  "vkseries": { "version": "1.45.2", "asar": "vkseries/app-1.45.2.asar", "sha256": "44d48157e256f4d69cea0fbb27ee4b83958589f17f5f52d6ce39fad1f3285260", "size": 2057321, "electron": "33.2.1", "notes": "Langues en plus (EN/DE/ES) sans réécoute ; sous-titres toujours à jour. Qualité vidéo, casting, « entièrement sous-titrée »." },
+  "vkseries": { "version": "1.46.0", "asar": "vkseries/app-1.46.0.asar", "sha256": "578b6fef9898c8a804a1dce98d5df3c8152963d496e39a79d94734a88c9a3a62", "size": 2068775, "electron": "33.2.1", "notes": "Langue d'origine de chaque série (turc par défaut) et alerte si l'IA entend une autre langue. Langues des sous-titres plus claires." },
   "android": { "code": 10, "version": "1.5.1", "apk": "android/VkTV-1.5.1.apk", "notes": "Faite pour les Android récents (plus d'avertissement « version antérieure d'Android ») · diffusion sur TV · mise à jour sans réinstaller" },
   "android_www": { "version": "1.6.7", "zip": "vktv/www-1.6.7.zip", "sha256": "e6ab6719c917e0dfc3616a2ee3b3f122b4796f1d95aea5387ce0ff8de56095a6", "minApk": 9 },
   "vkseries_android": { "code": 6, "version": "2.1.0", "apk": "android/VDIZI-2.1.0.apk", "notes": "VkSéries devient VDIZI : nouveau nom et nouveau logo" },
-  "vkseries_www": { "version": "1.45.2", "zip": "vkseries/www-1.45.2.zip", "sha256": "3cc523d7e8bbdaa23c2d6db74b1fdaa0f09e70020b5462939a662b4ae42b42aa", "minApk": 4 }
+  "vkseries_www": { "version": "1.46.0", "zip": "vkseries/www-1.46.0.zip", "sha256": "aff7ea6a0933b381049de0cf484724227ee52a2bf553ad778250d99c9d939b30", "minApk": 4 }
 }
