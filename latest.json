@@ -1,8 +1,8 @@
 {
   "vktv": { "version": "1.6.7", "asar": "vktv/app-1.6.7.asar", "sha256": "bb842255162803852b2e1b1bf132c9cfe56e5f17e859e5171cb0c097ee275c46", "size": 1797899, "electron": "33.2.1", "notes": "Améliorations du compte en ligne" },
-  "vkseries": { "version": "1.49.0", "asar": "vkseries/app-1.49.0.asar", "sha256": "b1651e87518f5807d351e3e4bff18edd8c2107fb9f453818d80d34f988429c4d", "size": 2635564, "electron": "33.2.1", "notes": "Tout traduit en anglais, allemand et espagnol · cookies YouTube expliqués pour Firefox · moins de demandes au serveur" },
+  "vkseries": { "version": "1.49.1", "asar": "vkseries/app-1.49.1.asar", "sha256": "29fcfa5f36f22aa483dd3ed0bdf6f650c22c80aad6231d06ac3b51271f8857aa", "size": 2651143, "electron": "33.2.1", "notes": "Cookies YouTube : étapes corrigées, cookies expirés signalés · cadre « Qui a traduit tes épisodes »" },
   "android": { "code": 10, "version": "1.5.1", "apk": "android/VkTV-1.5.1.apk", "notes": "Faite pour les Android récents (plus d'avertissement « version antérieure d'Android ») · diffusion sur TV · mise à jour sans réinstaller" },
   "android_www": { "version": "1.6.7", "zip": "vktv/www-1.6.7.zip", "sha256": "e6ab6719c917e0dfc3616a2ee3b3f122b4796f1d95aea5387ce0ff8de56095a6", "minApk": 9 },
   "vkseries_android": { "code": 6, "version": "2.1.0", "apk": "android/VDIZI-2.1.0.apk", "notes": "VkSéries devient VDIZI : nouveau nom et nouveau logo" },
-  "vkseries_www": { "version": "1.49.0", "zip": "vkseries/www-1.49.0.zip", "sha256": "522b881bed26734fd406fb60f140044f8a12526145cd69430d0faa2260619de3", "minApk": 4 }
+  "vkseries_www": { "version": "1.49.1", "zip": "vkseries/www-1.49.1.zip", "sha256": "5426a0058446b24f04e45418d30fbc1b08885625dcbb5b3eb7cd3040b80ca2a1", "minApk": 4 }
 }
