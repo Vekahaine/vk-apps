@@ -1,8 +1,8 @@
 {
   "vktv": { "version": "1.6.7", "asar": "vktv/app-1.6.7.asar", "sha256": "bb842255162803852b2e1b1bf132c9cfe56e5f17e859e5171cb0c097ee275c46", "size": 1797899, "electron": "33.2.1", "notes": "Améliorations du compte en ligne" },
-  "vkseries": { "version": "1.49.7", "asar": "vkseries/app-1.49.7.asar", "sha256": "734e570112c23e27f5e6193088ae61f7b10eb954b66b6fc9e6437f72b2d226b0", "size": 2686129, "electron": "33.2.1", "notes": "Écoute des dialogues sur la carte graphique du PC (gratuite, sans limite)" },
+  "vkseries": { "version": "1.49.8", "asar": "vkseries/app-1.49.8.asar", "sha256": "96af95ea7d0821906f992d92ebab617f605748d5191db4222847c0c5a6122724", "size": 2690313, "electron": "33.2.1", "notes": "Bouton « Changer la limite » du stockage" },
   "android": { "code": 10, "version": "1.5.1", "apk": "android/VkTV-1.5.1.apk", "notes": "Faite pour les Android récents (plus d'avertissement « version antérieure d'Android ») · diffusion sur TV · mise à jour sans réinstaller" },
   "android_www": { "version": "1.6.7", "zip": "vktv/www-1.6.7.zip", "sha256": "e6ab6719c917e0dfc3616a2ee3b3f122b4796f1d95aea5387ce0ff8de56095a6", "minApk": 9 },
   "vkseries_android": { "code": 6, "version": "2.1.0", "apk": "android/VDIZI-2.1.0.apk", "notes": "VkSéries devient VDIZI : nouveau nom et nouveau logo" },
-  "vkseries_www": { "version": "1.49.7", "zip": "vkseries/www-1.49.7.zip", "sha256": "f88597302ee4e08cbc6548e44211692309dd2429be44b58c6b0f5bba1baef199", "minApk": 4 }
+  "vkseries_www": { "version": "1.49.8", "zip": "vkseries/www-1.49.8.zip", "sha256": "db4ef8f732b9669a3bc996587c23fe46a0c91425d7006663b908db2f0e5db9e8", "minApk": 4 }
 }
