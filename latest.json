@@ -1,8 +1,8 @@
 {
   "vktv": { "version": "1.6.7", "asar": "vktv/app-1.6.7.asar", "sha256": "bb842255162803852b2e1b1bf132c9cfe56e5f17e859e5171cb0c097ee275c46", "size": 1797899, "electron": "33.2.1", "notes": "Améliorations du compte en ligne" },
-  "vkseries": { "version": "1.50.4", "asar": "vkseries/app-1.50.4.asar", "sha256": "121e89549cb501caa004e878f6f780490a572f2b088712939330647e4bcf9510", "size": 2733245, "electron": "33.2.1", "notes": "Saisons trouvées toutes seules (Sezon Finali)" },
+  "vkseries": { "version": "1.50.5", "asar": "vkseries/app-1.50.5.asar", "sha256": "7ecba2cd751261ca434271c59effea7a5093b51a162f7efc482d7a1cc8ff6715", "size": 2761959, "electron": "33.2.1", "notes": "Trouver les épisodes tout seul sur YouTube (feu vert)" },
   "android": { "code": 10, "version": "1.5.1", "apk": "android/VkTV-1.5.1.apk", "notes": "Faite pour les Android récents (plus d'avertissement « version antérieure d'Android ») · diffusion sur TV · mise à jour sans réinstaller" },
   "android_www": { "version": "1.6.7", "zip": "vktv/www-1.6.7.zip", "sha256": "e6ab6719c917e0dfc3616a2ee3b3f122b4796f1d95aea5387ce0ff8de56095a6", "minApk": 9 },
   "vkseries_android": { "code": 6, "version": "2.1.0", "apk": "android/VDIZI-2.1.0.apk", "notes": "VkSéries devient VDIZI : nouveau nom et nouveau logo" },
-  "vkseries_www": { "version": "1.50.4", "zip": "vkseries/www-1.50.4.zip", "sha256": "580ffcfdad0315d35897ec6e6b1f9a071fd6cf61a66decd4e8811207ef3c0972", "minApk": 4 }
+  "vkseries_www": { "version": "1.50.5", "zip": "vkseries/www-1.50.5.zip", "sha256": "e1689c266f24ed23994310b0c31d918c6e3bf5cad1c116eec5572ebdeb9cd5a9", "minApk": 4 }
 }
