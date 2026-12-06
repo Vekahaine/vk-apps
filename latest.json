@@ -1,8 +1,8 @@
 {
   "vktv": { "version": "1.6.7", "asar": "vktv/app-1.6.7.asar", "sha256": "bb842255162803852b2e1b1bf132c9cfe56e5f17e859e5171cb0c097ee275c46", "size": 1797899, "electron": "33.2.1", "notes": "Améliorations du compte en ligne" },
-  "vkseries": { "version": "1.50.8", "asar": "vkseries/app-1.50.8.asar", "sha256": "9fd2b985d0edd805c00ff5a9d43353d1be7d724f0fc426317131f029b4357f80", "size": 2779610, "electron": "33.2.1", "notes": "Modèle économique au choix par épisode" },
+  "vkseries": { "version": "1.50.9", "asar": "vkseries/app-1.50.9.asar", "sha256": "5e95e01293c836dc989f88aeff738c7ec4217d9412f9318865b1f26b3909f24c", "size": 2785141, "electron": "33.2.1", "notes": "Robot YouTube : choix du modèle de traduction" },
   "android": { "code": 10, "version": "1.5.1", "apk": "android/VkTV-1.5.1.apk", "notes": "Faite pour les Android récents (plus d'avertissement « version antérieure d'Android ») · diffusion sur TV · mise à jour sans réinstaller" },
   "android_www": { "version": "1.6.7", "zip": "vktv/www-1.6.7.zip", "sha256": "e6ab6719c917e0dfc3616a2ee3b3f122b4796f1d95aea5387ce0ff8de56095a6", "minApk": 9 },
   "vkseries_android": { "code": 6, "version": "2.1.0", "apk": "android/VDIZI-2.1.0.apk", "notes": "VkSéries devient VDIZI : nouveau nom et nouveau logo" },
-  "vkseries_www": { "version": "1.50.8", "zip": "vkseries/www-1.50.8.zip", "sha256": "9ef481814197494763881fe4da110d14ff2d08be8d948432ea41610e1d80eb69", "minApk": 4 }
+  "vkseries_www": { "version": "1.50.9", "zip": "vkseries/www-1.50.9.zip", "sha256": "797868a281a49d98e73eed053b821eed613c74a67be5d9133949d3975e511ed1", "minApk": 4 }
 }
