@@ -1,8 +1,8 @@
 {
   "vktv": { "version": "1.6.7", "asar": "vktv/app-1.6.7.asar", "sha256": "bb842255162803852b2e1b1bf132c9cfe56e5f17e859e5171cb0c097ee275c46", "size": 1797899, "electron": "33.2.1", "notes": "Améliorations du compte en ligne" },
-  "vkseries": { "version": "1.50.19", "asar": "vkseries/app-1.50.19.asar", "sha256": "9c845f909884f5f90440952551f69748485f26433d253d82fc71139d1e0ba881", "size": 2820150, "electron": "33.2.1", "notes": "Référencement" },
+  "vkseries": { "version": "1.50.20", "asar": "vkseries/app-1.50.20.asar", "sha256": "cdde615cc2808685a83ccfcf3aa9108b1e3a39de67c4cbe26d328126718001ec", "size": 2822284, "electron": "33.2.1", "notes": "Relais Flash si Flash-Lite en panne" },
   "android": { "code": 10, "version": "1.5.1", "apk": "android/VkTV-1.5.1.apk", "notes": "Faite pour les Android récents (plus d'avertissement « version antérieure d'Android ») · diffusion sur TV · mise à jour sans réinstaller" },
   "android_www": { "version": "1.6.7", "zip": "vktv/www-1.6.7.zip", "sha256": "e6ab6719c917e0dfc3616a2ee3b3f122b4796f1d95aea5387ce0ff8de56095a6", "minApk": 9 },
   "vkseries_android": { "code": 6, "version": "2.1.0", "apk": "android/VDIZI-2.1.0.apk", "notes": "VkSéries devient VDIZI : nouveau nom et nouveau logo" },
-  "vkseries_www": { "version": "1.50.19", "zip": "vkseries/www-1.50.19.zip", "sha256": "eedac8a9db1bd7ca5bb0ad360f4838310a7a53507738fb7fc3345a878d82345c", "minApk": 4 }
+  "vkseries_www": { "version": "1.50.20", "zip": "vkseries/www-1.50.20.zip", "sha256": "c986966b27a6a7fe3e6b665b351dbc494948255416534fcf04130c93576a55c9", "minApk": 4 }
 }
