@@ -1,8 +1,8 @@
 {
   "vktv": { "version": "1.6.7", "asar": "vktv/app-1.6.7.asar", "sha256": "bb842255162803852b2e1b1bf132c9cfe56e5f17e859e5171cb0c097ee275c46", "size": 1797899, "electron": "33.2.1", "notes": "Améliorations du compte en ligne" },
-  "vkseries": { "version": "1.50.37", "asar": "vkseries/app-1.50.37.asar", "sha256": "2acb468d10332e0506c0427a746e3661639660e5fb49dba649bc390f808e71a4", "size": 2994695, "electron": "33.2.1", "notes": "Bouton YouTube en haut" },
+  "vkseries": { "version": "1.50.38", "asar": "vkseries/app-1.50.38.asar", "sha256": "0cf55f9246056c79b01cc112434fcba66815c0594bd76958d77822043e894922", "size": 2996916, "electron": "33.2.1", "notes": "Plus de sous-titrage ni de mise en ligne en double" },
   "android": { "code": 10, "version": "1.5.1", "apk": "android/VkTV-1.5.1.apk", "notes": "Faite pour les Android récents (plus d'avertissement « version antérieure d'Android ») · diffusion sur TV · mise à jour sans réinstaller" },
   "android_www": { "version": "1.6.7", "zip": "vktv/www-1.6.7.zip", "sha256": "e6ab6719c917e0dfc3616a2ee3b3f122b4796f1d95aea5387ce0ff8de56095a6", "minApk": 9 },
   "vkseries_android": { "code": 6, "version": "2.1.0", "apk": "android/VDIZI-2.1.0.apk", "notes": "VkSéries devient VDIZI : nouveau nom et nouveau logo" },
-  "vkseries_www": { "version": "1.50.37", "zip": "vkseries/www-1.50.37.zip", "sha256": "e0f020fdfadcfc8c1981f55e44d71c9efccb5b0685579fb496e570aeca9fda01", "minApk": 4 }
+  "vkseries_www": { "version": "1.50.38", "zip": "vkseries/www-1.50.38.zip", "sha256": "244ecd61e3409a96bc9f8d1affdbb9247297aa47c3cbcd87c3e1c6958f456444", "minApk": 4 }
 }
