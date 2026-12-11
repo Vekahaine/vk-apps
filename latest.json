@@ -1,8 +1,8 @@
 {
   "vktv": { "version": "1.6.7", "asar": "vktv/app-1.6.7.asar", "sha256": "bb842255162803852b2e1b1bf132c9cfe56e5f17e859e5171cb0c097ee275c46", "size": 1797899, "electron": "33.2.1", "notes": "Améliorations du compte en ligne" },
-  "vkseries": { "version": "1.50.40", "asar": "vkseries/app-1.50.40.asar", "sha256": "510855cc425ee6d6ec0f7259e7b334636285ecb27facfb6f46897980435d3671", "size": 3002155, "electron": "33.2.1", "notes": "Durées dans le rapport de l'épisode" },
+  "vkseries": { "version": "1.50.41", "asar": "vkseries/app-1.50.41.asar", "sha256": "82f49a2185d8193ae272c79c84fd5836b3cda8ecae9c0269991955f28df891a5", "size": 3008958, "electron": "33.2.1", "notes": "1.50.41 : sous-titres plus rapides (blocs de 500), reprise en ligne, écoute turbo si Groq saturé" },
   "android": { "code": 10, "version": "1.5.1", "apk": "android/VkTV-1.5.1.apk", "notes": "Faite pour les Android récents (plus d'avertissement « version antérieure d'Android ») · diffusion sur TV · mise à jour sans réinstaller" },
   "android_www": { "version": "1.6.7", "zip": "vktv/www-1.6.7.zip", "sha256": "e6ab6719c917e0dfc3616a2ee3b3f122b4796f1d95aea5387ce0ff8de56095a6", "minApk": 9 },
   "vkseries_android": { "code": 6, "version": "2.1.0", "apk": "android/VDIZI-2.1.0.apk", "notes": "VkSéries devient VDIZI : nouveau nom et nouveau logo" },
-  "vkseries_www": { "version": "1.50.40", "zip": "vkseries/www-1.50.40.zip", "sha256": "f5207dfe951b58de693ad9aa5571b8c118fc97173c750a5b749515a6098aa36c", "minApk": 4 }
+  "vkseries_www": { "version": "1.50.41", "zip": "vkseries/www-1.50.41.zip", "sha256": "a35bbab393de952236778b53f10e27b15049810de0b69775bedee83f2ff92668", "minApk": 4 }
 }
