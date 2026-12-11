@@ -1,8 +1,8 @@
 {
   "vktv": { "version": "1.6.7", "asar": "vktv/app-1.6.7.asar", "sha256": "bb842255162803852b2e1b1bf132c9cfe56e5f17e859e5171cb0c097ee275c46", "size": 1797899, "electron": "33.2.1", "notes": "Améliorations du compte en ligne" },
-  "vkseries": { "version": "1.50.43", "asar": "vkseries/app-1.50.43.asar", "sha256": "cd3c6e6bba9ac6d3bb663cb91eb8dd06e593e32487d853248e305525b54ce172", "size": 3038001, "electron": "33.2.1", "notes": "1.50.43 : GitHub met en ligne, Railway sous-titre, reprise automatique quand les IA sont saturées" },
+  "vkseries": { "version": "1.50.44", "asar": "vkseries/app-1.50.44.asar", "sha256": "38072972231f0457c32ac81458d206e368a2c90e9ea3aad1d9201dd969ec1e36", "size": 3039909, "electron": "33.2.1", "notes": "1.50.44 : durées visibles sous chaque épisode, durée de mise en ligne du robot corrigée" },
   "android": { "code": 10, "version": "1.5.1", "apk": "android/VkTV-1.5.1.apk", "notes": "Faite pour les Android récents (plus d'avertissement « version antérieure d'Android ») · diffusion sur TV · mise à jour sans réinstaller" },
   "android_www": { "version": "1.6.7", "zip": "vktv/www-1.6.7.zip", "sha256": "e6ab6719c917e0dfc3616a2ee3b3f122b4796f1d95aea5387ce0ff8de56095a6", "minApk": 9 },
   "vkseries_android": { "code": 6, "version": "2.1.0", "apk": "android/VDIZI-2.1.0.apk", "notes": "VkSéries devient VDIZI : nouveau nom et nouveau logo" },
-  "vkseries_www": { "version": "1.50.43", "zip": "vkseries/www-1.50.43.zip", "sha256": "3c815372533c28114996b0cf00ba1184f81b76330211321ea56a7fb9b354ffa6", "minApk": 4 }
+  "vkseries_www": { "version": "1.50.44", "zip": "vkseries/www-1.50.44.zip", "sha256": "745559fad3d553a2184abf73f1bc5f6a4a17c8ed46caf4f0c2e31421b7ed2279", "minApk": 4 }
 }
